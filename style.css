@@ -1,0 +1,219 @@
+body{
+    margin: 0px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-body{
+    display: flex;
+    height: 100vh;
+}
+
+.side-bar{
+    background-color: rgb(0, 0, 0);
+    width: 340px;
+    padding: 0.4rem;
+}
+.side-content{
+    display: flex;
+    height: 120px;
+    background-color: #121212;
+    border-radius: 1rem;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.25rem 0.25rem;   
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+.side-menu{
+    opacity: 0.7;
+    font-size: 1.2rem;
+}
+.side-menu:hover{
+    opacity: 1;
+}
+.side-menu i{
+    line-height: 3rem;
+    margin-left: 1.2rem;
+}
+.side-menu a{
+    line-height: 3rem;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 2rem;
+}
+/* libarary  */
+.libarary{
+    background-color: #121212;
+    height: 100%;
+    border-radius: 1rem;
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.25rem; 
+}
+.libarary-option{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.Libarary-menu img{
+    height: 1.25rem;
+    width: 1.25rem;
+    margin-left: 1.4rem;
+}
+.lib-icon{
+    display: flex;
+    font-size: 1.3rem;
+}
+.lib-icon i{
+    font-size: 1.3rem;
+    margin-right: 1rem;
+    opacity: 0.7;
+}
+.lib-icon i:hover{
+    opacity: 1;
+}
+/* playlist */
+.playlist{
+    background-color: #232323;
+    height: 7rem;
+    border-radius: 1rem;
+    margin: 0.75rem 0 1.75rem 0;
+    padding: 0.75rem 1rem;
+}
+.par1{
+    margin-top: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+.par2{
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+.badges{
+    background-color: #fff;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    height: 2rem;
+    font-weight: bold;
+    
+}
+/* player area  */
+.main-content{
+    background-color: #121212;
+    flex: 1;
+    overflow: auto;
+    padding: 0 1.5rem 0 0.5rem ;
+}
+/* audioo system  */
+
+.sticky-nav{
+    position: sticky;
+    top: 0px;
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.sticky-left-right{
+    margin-top: 0.8rem;
+    padding: 0.2rem;
+    margin-bottom: 0.5rem;
+}
+.sticky-butns{
+    margin-top: 0.8rem;
+    padding: 0.2rem;
+    margin-bottom: 0.5rem;
+    margin-right: 0.9rem;
+}
+
+.sticky-butns i{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-left: 1rem;
+}
+
+/* card-player */
+
+.card-container{
+    display: flex;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+   
+}
+.card-image{
+    background-color: #232323;
+    width: 150px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 0.9rem;
+}
+
+
+.card-image img{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+.card-head{
+    font-weight: 600;
+}
+.card-deatilas{
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+
+/* video player  */
+
+
+.music-player{
+    background-color: rgb(0, 0, 0);
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 70px;
+    /* border-radius: 15px; */
+   
+}
+
+.music-player-one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.music-player-one img{
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-left: 2rem;
+    margin-top: 1.5rem;
+    margin-right: 3rem;
+    opacity: 0.7;
+}
+.music-player-one img:hover{
+    opacity: 1;
+    width: 1.90rem;
+    height: 1.90rem;
+    
+}
+
+.music-control{
+    font-weight: bold;
+    margin-right: rem;
+    margin-top: 0.8rem;
+    
+}
+input{
+    width: 30rem;
+}
